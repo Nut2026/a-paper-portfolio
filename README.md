@@ -1,6 +1,6 @@
 ## a-paper-portfolio
 
-meet a one-sheet portfolio, programmed in 3h 15min or less!
+meet a one-sheet portfolio, programmed with quite a few files but lots of enthusiasm!
 
 ### a bit more about me
 - https://github.com/Nut2026/Nut2026 does the showing
@@ -13,6 +13,6 @@ meet a one-sheet portfolio, programmed in 3h 15min or less!
 
 i'll do the tedious stuff YouTubers kindly ask their awed users - please like i'll hand you a cookie and pleasee subscribe i'll materialise a metaphorical bear hug, even if my videos have you bearing with me. ummm if you've never watched, you'll never know. *winks*
 
-now that you've not only came here but also read to the end, why not star the repo and gimme a follow (only if kind you really think this humbly deserves that all, of course)
+now that you've not only came here but also read to the end, why not star the repo and gimme a follow, only if kind you really think this humbly deserves that all, of course :)
 
 ...Forgive my rambling. Anyway, to everyone and anyone reading this, Churro Cheers, have a nice day!!
