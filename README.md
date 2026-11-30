@@ -24,4 +24,4 @@ and i'll do the tedious stuff YouTubers kindly ask their awed users: please like
 
 ...if you've never watched, you'll never know. :))
 
-Pardon my rambling. Anyway, to everyone and anyone reading this, Churro Cheers, have a nice day!!
+have a nice day!!
