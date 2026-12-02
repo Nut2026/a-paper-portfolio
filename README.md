@@ -2,6 +2,8 @@
 
 meet a one-sheet portfolio, programmed with very few files but lots of enthusiasm!
 
+![A Paper Portfolio](assets/a-paper-portfolio.jpg)
+
 #### here's a mission list for you :)
 - [ ] click on About Me!
 - [ ] find my name, hover over it, and watch the magic happen.
@@ -25,3 +27,7 @@ and i'll do the tedious stuff YouTubers kindly ask their awed users: please like
 ...if you've never watched, you'll never know. :))
 
 have a nice day!!
+
+---
+
+—wait a sec, you know you can visit ride your plane for free right [here](https://nut2026.github.io/a-paper-portfolio/), right?
